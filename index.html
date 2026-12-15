@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Green Petals — Simple is always elegant</title>
+  <meta name="description" content="The Green Petals: wedding decorations and florals in Kandy and Colombo. Draw the curtains, dress a table, and send your wedding idea in a minute.">
+  <meta property="og:title" content="The Green Petals — Simple is always elegant">
+  <meta property="og:description" content="Wedding decorations and florals in Kandy and Colombo. Dress a table and send us your idea.">
+  <meta property="og:image" content="https://green-petals-weddings-portfolio.vercel.app/assets/img/hall-doors.jpg">
+  <meta name="theme-color" content="#1f2a20">
+  <link rel="icon" href="favicon.ico?v=1" sizes="48x48">
+  <link rel="icon" href="assets/favicon.svg?v=1" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Figtree:wght@400;500;600&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>#loader{display:none}.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body class="loading">
+
+  <div id="loader" aria-hidden="true">
+    <div class="load-ui">
+      <svg viewBox="0 0 200 240" class="sprig">
+        <path id="stem" d="M100 230 C96 180 104 140 100 96" fill="none" stroke="#cdd8b8" stroke-width="2.500" stroke-linecap="round" pathLength="1"/>
+        <g id="leaves" fill="#8fa77a">
+          <path class="lf" d="M100 190 C70 188 54 168 50 150 C76 150 96 164 100 190Z"/>
+          <path class="lf" d="M100 160 C130 158 146 138 150 120 C124 120 104 134 100 160Z"/>
+          <path class="lf" d="M100 128 C78 124 66 110 64 96 C84 98 98 108 100 128Z"/>
+        </g>
+        <g id="bloom" transform="translate(100 80)">
+          <g class="petals"><ellipse cx="0" cy="-22" rx="11" ry="22"/><ellipse cx="0" cy="-22" rx="11" ry="22" transform="rotate(72)"/><ellipse cx="0" cy="-22" rx="11" ry="22" transform="rotate(144)"/><ellipse cx="0" cy="-22" rx="11" ry="22" transform="rotate(216)"/><ellipse cx="0" cy="-22" rx="11" ry="22" transform="rotate(288)"/></g>
+          <circle r="7" fill="#d9b86a"/>
+        </g>
+      </svg>
+      <p class="brand-line">The Green Petals</p>
+      <p class="load-line"><span id="loadWord">Gathering the flowers</span> <b id="loadPct">0</b>%</p>
+    </div>
+  </div>
+
+  <header class="top">
+    <a class="brand" href="#home" aria-label="The Green Petals, home"><span class="mark" aria-hidden="true"></span><span class="script">Green Petals</span></a>
+    <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#story">The day</a>
+      <a href="#lab">Dress a table</a>
+      <a href="#reels">Reels</a>
+      <a href="#enquire">Enquire</a>
+      <a class="nav-cta" href="#enquire">Plan with us</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- hero: draw the curtains -->
+    <section id="home" class="hero" aria-label="Welcome">
+      <img class="hero-img" src="assets/img/hall-doors.jpg" alt="A timber hall filled with soft pink and white wedding florals along long wooden tables">
+      <div class="hero-shade"></div>
+      <div class="drape l" id="drapeL"></div>
+      <div class="drape r" id="drapeR"></div>
+      <div class="hero-text" id="heroText">
+        <p class="eyebrow">Wedding decorations · Kandy | Colombo</p>
+        <h1><span class="script">The</span> Green Petals</h1>
+        <p class="tag">“Simple is always elegant.”</p>
+      </div>
+      <div class="curtain-ctl" id="curtainCtl">
+        <label for="curtainRange" id="curtainLabel">Draw the curtains</label>
+        <input id="curtainRange" type="range" min="0" max="100" value="0" aria-describedby="curtainLabel">
+      </div>
+      <canvas id="petalCv" aria-hidden="true"></canvas>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-run" id="marquee">
+      <span>Backdrops &amp; drapes</span><i>❦</i><span>Florals</span><i>❦</i><span>Candle light</span><i>❦</i><span>Table styling</span><i>❦</i><span>Marquees</span><i>❦</i><span>Kandy</span><i>❦</i><span>Colombo</span><i>❦</i>
+    </div></div>
+
+    <!-- chapters -->
+    <section id="story" class="story wrap">
+      <p class="eyebrow reveal">The day, drape by drape</p>
+      <h2 class="title reveal">From the first curtain <em>to the last candle</em></h2>
+      <p class="sub reveal">Five little scenes from the wedding decorations we share on Instagram. Tap a small photo to bring it forward.</p>
+      <div class="chapters" id="chapters"></div>
+    </section>
+
+    <!-- table lab -->
+    <section id="lab" class="lab">
+      <div class="wrap">
+        <p class="eyebrow reveal">Try it yourself</p>
+        <h2 class="title reveal">Dress <em>your</em> table</h2>
+        <p class="sub reveal">Pick a cloth, tap things to add them to the table, then drag them where you like. Your table goes into your enquiry.</p>
+        <div class="lab-grid reveal">
+          <div class="table-stage">
+            <div class="table" id="table" aria-label="Round table, drag items to arrange them"></div>
+            <p class="count" id="tableCount">An empty table. Add something lovely.</p>
+          </div>
+          <div class="tray">
+            <fieldset>
+              <legend>Table cloth</legend>
+              <div class="cloths" id="cloths" role="radiogroup" aria-label="Table cloth">
+                <button type="button" role="radio" aria-checked="true" data-c="ivory" style="--sw:#f6f0e4">Ivory</button>
+                <button type="button" role="radio" aria-checked="false" data-c="sage" style="--sw:#aebb98">Sage</button>
+                <button type="button" role="radio" aria-checked="false" data-c="champagne" style="--sw:#dcc7a4">Champagne</button>
+                <button type="button" role="radio" aria-checked="false" data-c="blush" style="--sw:#ecc9c4">Blush</button>
+                <button type="button" role="radio" aria-checked="false" data-c="wine" style="--sw:#6e2433">Burgundy</button>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Add to the table</legend>
+              <div class="items" id="items"></div>
+            </fieldset>
+            <div class="lab-actions">
+              <button type="button" class="btn ghost" id="shuffle">Style it for me</button>
+              <button type="button" class="btn ghost" id="clear">Clear table</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- reels -->
+    <section id="reels" class="reels wrap">
+      <p class="eyebrow reveal">In motion</p>
+      <h2 class="title reveal">Watch it <em>come together</em></h2>
+      <div class="reel-row" id="reelRow"></div>
+    </section>
+
+    <!-- enquiry -->
+    <section id="enquire" class="enq">
+      <div class="wrap">
+        <p class="eyebrow reveal">Let's plan it</p>
+        <h2 class="title reveal">Tell us about <em>your day</em></h2>
+        <p class="sub reveal">Fill this in and we'll prepare a message that opens in WhatsApp for you to send to us. The Green Petals will reply with next steps.</p>
+        <form class="enq-form reveal" id="enqForm" novalidate>
+          <div class="grid2">
+            <label>Your name<input type="text" id="eName" autocomplete="name" placeholder="e.g. Nimali" required></label>
+            <label>Wedding date<input type="date" id="eDate" required></label>
+          </div>
+          <fieldset>
+            <legend>Where is the wedding?</legend>
+            <div class="chips" id="eWhere" role="radiogroup" aria-label="Location">
+              <button type="button" class="chip" role="radio" aria-checked="false" data-v="Kandy">Kandy</button>
+              <button type="button" class="chip" role="radio" aria-checked="false" data-v="Colombo">Colombo</button>
+              <button type="button" class="chip" role="radio" aria-checked="false" data-v="Somewhere else">Somewhere else</button>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>The feeling you love</legend>
+            <div class="chips" id="eStyle" role="radiogroup" aria-label="Style">
+              <button type="button" class="chip" role="radio" aria-checked="false" data-v="Soft ivory and drapes">Soft ivory &amp; drapes</button>
+              <button type="button" class="chip" role="radio" aria-checked="false" data-v="Garden florals">Garden florals</button>
+              <button type="button" class="chip" role="radio" aria-checked="false" data-v="Candle-lit and romantic">Candle-lit &amp; romantic</button>
+              <button type="button" class="chip" role="radio" aria-checked="false" data-v="Not sure yet">Not sure yet</button>
+            </div>
+          </fieldset>
+          <div class="grid2">
+            <label>Approximate guests<input type="number" id="eGuests" min="1" max="2000" inputmode="numeric" placeholder="e.g. 150"></label>
+            <label>Anything else (optional)<input type="text" id="eNote" placeholder="Venue, colours, ideas…"></label>
+          </div>
+          <fieldset>
+            <legend>Send to</legend>
+            <div class="chips" id="eNum" role="radiogroup" aria-label="Which number">
+              <button type="button" class="chip" role="radio" aria-checked="true" data-n="94773538855">077 353 8855</button>
+              <button type="button" class="chip" role="radio" aria-checked="false" data-n="94767378168">076 737 8168</button>
+            </div>
+          </fieldset>
+          <p class="error" id="eErr" role="alert" hidden></p>
+          <div class="enq-actions">
+            <button type="submit" class="btn wa">Send on WhatsApp</button>
+            <a class="btn ghost" id="eCall" href="tel:+94773538855">Call us</a>
+          </div>
+          <p class="fine">Nothing is stored on this website. Your message opens in WhatsApp and you press send.<span id="tableNote"></span></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="follow">
+      <p class="script big">See more petals</p>
+      <div class="cta">
+        <a class="btn" href="https://www.instagram.com/greenpetals_weddings/" target="_blank" rel="noopener">Instagram @greenpetals_weddings</a>
+        <a class="btn ghost" href="https://www.facebook.com/profile.php?id=100063689887830" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>The Green Petals · Kandy | Colombo</p>
+    <p>A concept website by SYNCODE. Photos and videos belong to The Green Petals and the credited vendors.</p>
+  </footer>
+
+  <div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-label="Viewer">
+    <button class="close" data-close aria-label="Close">×</button>
+    <button class="nav-btn prev" id="mPrev" aria-label="Previous">‹</button>
+    <div class="modal-box" id="modalBox"></div>
+    <button class="nav-btn next" id="mNext" aria-label="Next">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

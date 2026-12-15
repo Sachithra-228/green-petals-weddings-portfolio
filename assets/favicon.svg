@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="15" fill="#1f2a20"/>
+  <!-- five petals around a gold centre, with two leaves -->
+  <g transform="translate(32 28)" fill="#f6f1e7">
+    <ellipse cx="0" cy="-12" rx="6.500" ry="12"/>
+    <ellipse cx="0" cy="-12" rx="6.500" ry="12" transform="rotate(72)"/>
+    <ellipse cx="0" cy="-12" rx="6.500" ry="12" transform="rotate(144)"/>
+    <ellipse cx="0" cy="-12" rx="6.500" ry="12" transform="rotate(216)"/>
+    <ellipse cx="0" cy="-12" rx="6.500" ry="12" transform="rotate(288)"/>
+  </g>
+  <circle cx="32" cy="28" r="5" fill="#d9b86a"/>
+  <path d="M32 44c-1 6-1 10 0 14" stroke="#8fa77a" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M32 54C24 54 19 50 18 45c7 0 12 3 14 9zM32 54c8 0 13-4 14-9-7 0-12 3-14 9z" fill="#8fa77a"/>
+</svg>
