@@ -87,6 +87,7 @@
   const mq = $('#marquee'); mq.innerHTML += mq.innerHTML;
 
   /* ---------- chapters ---------- */
+  // Each chapter has a short text and a few photos (file name in assets/img, alt text). Add or reorder here.
   const chapters = [
     { t: 'The backdrop', p: 'Soft drapes, tall florals and warm lamps: the first thing guests see and the last thing they photograph.', pics: [['drape-lamps', 'Cream drapes with table lamps and white florals'], ['drape-chandelier', 'Draped backdrop with a chandelier and floral arrangements'], ['floral-sofa', 'A floral stage with a hanging crystal chandelier']] },
     { t: 'The long table', p: 'Neutral linen, golden chairs and florals that tumble down the side. Simple, and still a little bit grand.', pics: [['long-table', 'A long dining table with white napkins and greenery'], ['long-table-roses', 'A table runner of roses along the head table'], ['head-table', 'A head table draped in blush with rows of candles']] },
